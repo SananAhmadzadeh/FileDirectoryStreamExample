@@ -1,0 +1,14 @@
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\bin\Debug\net9.0\FileDirectoryExample.exe
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\bin\Debug\net9.0\FileDirectoryExample.deps.json
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\bin\Debug\net9.0\FileDirectoryExample.runtimeconfig.json
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\bin\Debug\net9.0\FileDirectoryExample.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\bin\Debug\net9.0\FileDirectoryExample.pdb
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\obj\Debug\net9.0\FileDirectoryExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\obj\Debug\net9.0\FileDirectoryExample.AssemblyInfoInputs.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\obj\Debug\net9.0\FileDirectoryExample.AssemblyInfo.cs
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\obj\Debug\net9.0\FileDirectoryExample.csproj.CoreCompileInputs.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\obj\Debug\net9.0\FileDirectoryExample.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\obj\Debug\net9.0\refint\FileDirectoryExample.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\obj\Debug\net9.0\FileDirectoryExample.pdb
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\obj\Debug\net9.0\FileDirectoryExample.genruntimeconfig.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\FileDirectoryExample\obj\Debug\net9.0\ref\FileDirectoryExample.dll
